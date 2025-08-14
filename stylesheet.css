@@ -1,0 +1,22 @@
+body {
+    background-color: #eed74b;
+}
+
+#pikaPic{
+    height: 66vh;
+
+}
+
+
+.left-fixed {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1;
+}
+
+
+form{
+    position: relative;
+    z-index: 20;
+}
